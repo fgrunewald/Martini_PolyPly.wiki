@@ -1,0 +1,11 @@
+PolyPly is a Python program, which converts GROMACS input files to coordinates using a pseudo Monte-Carlo algorithm. It is aimed at generating coordinates of disordered and large molecules, such as polymers or dendimers. It also offers the possibility to integrate those molecules into environments. However, it is not intended to perform any from sampling or meaningful property calculation.
+
+= installation =
+
+= usage =
+
+== itps from library ==
+
+== itps form custom monomers ==
+
+= development notes =
