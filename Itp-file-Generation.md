@@ -1,4 +1,3 @@
-### Itp-file generation from library
 To generate a polymer itp-file this program offers two options. Either polymers from the library (mostly MARTINI) can be generated or one can generate polymers from custom monomer itp-files. 
 
 #### a - generate from library 
