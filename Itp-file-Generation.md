@@ -1,3 +1,17 @@
+### Itp-file generation from library
+To generate a polymer itp-file this program offers two options. Either polymers from the library (mostly MARTINI) can be generated or one can generate polymers from custom monomer itp-files. 
+
+#### a - generate from library 
+To generate a polymer, which is part of the library simply execute the following command:
+```
+polyply -polymer [name of polymer] -n_mon [repeat units] -o [outfile] -name [outname of polymer]
+```
+The 'n_mon' option sets the number of repeat units (i.e. n monomers) and the name option gives the possibility to give another than the default name to the polymer. The names of the polymers in the library can be found by executing the command:
+```
+polyply -lib
+```
+Note that the polymer name is composed of three components: an abbreviation, the force-field and the version of the force-field and/or model. The three parts are separated by a period. For example to get PEO MARTINI 2 use “PEO.martini.2” as name of the polymer. Feel free to propose new monomer itp files to be included in the monomer directory. More information on generating itp-files for block-copolymers, adding end-groups or custom itp-fiels can be found in the wiki pages. 
+
 #### b - generating block-copolymers
 The tool can also be used to generate a block-copolymers of a custom number of blocks. This can be done by supplying multiple names via the polymer directive and multiple numbers via the n_repeat diretive. For example to generate a block-copolymer of 100 repeat units of PS and 100 repeat units of PEO the input would be:
 ```
@@ -16,5 +30,5 @@ polyply -itp [name of polymer itp file] -n_mon [repeat units] -o [name of outfil
 ```
 Note by supplying multiple files also custom block-copolymer can be generated. 
 
-#### d - adding endgroups 
-The program also contains an option to add endgroups to the itp-file. The itp of the endgroup has to be supplied via the '-endgroup' option. Note that you can specify two files. The first will be the endgroup at the beginning of the itp file and the second will be set at the end. If you only want to specify a special group at the end provide an empty file in the first place. 
+#### d - adding end-groups 
+The program also contains an option to add end-groups to the itp-file. The itp-file of the end-group has to be supplied via the '-endgroup' option. Note that you can specify two files. The first will be the end-group at the beginning of the itp file and the second will be set at the end. If you only want to specify a special group at the end provide an empty file in the first place. Checkout the PEO on the example page for more details. 
