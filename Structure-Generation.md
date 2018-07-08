@@ -1,0 +1,1 @@
+Here are some explanations of more advanced settings for generating structures. 
